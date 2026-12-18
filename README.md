@@ -57,3 +57,7 @@ Each slide is a `<section class="slide">` inside `<div class="slides">` in `inde
 </section>
 ```
 
+- Set `data-section` to update the top-left section pill.
+- Set `data-title` to set the label shown in the `Overview (O)` grid.
+- Keep body text at **24px+** and limit each slide to one main idea.
+
