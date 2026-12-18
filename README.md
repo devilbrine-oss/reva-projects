@@ -1,3 +1,2 @@
-# reva-projects
+# REVA Science Projects — Presentation Guidelines & Mentor Briefing
 
-Projects repository for **Project Reva**.
