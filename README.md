@@ -43,3 +43,17 @@ reva-projects/
 └── assets/         # Folder for optional offline PNG/SVG diagram backups
 ```
 
+## How to Edit Slides
+
+Each slide is a `<section class="slide">` inside `<div class="slides">` in `index.html`:
+
+```html
+<section class="slide" data-section="Section 2: Device Information" data-title="My Custom Slide">
+  <div class="slide-header reveal reveal-1">
+    <h2 class="slide-title">Your Slide Title</h2>
+    <p class="slide-subtitle">Short one-line summary.</p>
+  </div>
+  <!-- Your cards, diagrams, or lists here -->
+</section>
+```
+
