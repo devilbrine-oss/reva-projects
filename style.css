@@ -884,3 +884,67 @@ body.hide-notes .mentor-note {
   color: var(--text-secondary);
   line-height: 1.32;
 }
+
+/* Slide Overview Modal */
+.overview-modal {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 8, 17, 0.94);
+  backdrop-filter: blur(8px);
+  z-index: 60;
+  padding: 48px 64px;
+  display: none;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.overview-modal.open {
+  display: flex;
+}
+
+.overview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.overview-item {
+  text-align: left;
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.overview-item:hover,
+.overview-item.current {
+  border-color: var(--accent-teal);
+  background: var(--bg-surface-alt);
+}
+
+.overview-item-num {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--accent-teal);
+}
+
+.overview-item-title {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+}
