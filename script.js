@@ -36,3 +36,15 @@
   const timerResetBtn = document.getElementById("timerResetBtn");
 
   let currentIndex = 0;
+
+  /* --------------------------------------------------------------------------
+     1. Responsive 16:9 Stage Scaling
+     Scales the fixed 1920x1080 stage to fit any smart board or laptop screen.
+     -------------------------------------------------------------------------- */
+  function scaleStage() {
+    if (!stage) return;
+    const scaleX = window.innerWidth / STAGE_WIDTH;
+    const scaleY = window.innerHeight / STAGE_HEIGHT;
+    const scale = Math.min(scaleX, scaleY);
+    stage.style.transform = "scale(" + scale + ")";
+  }
