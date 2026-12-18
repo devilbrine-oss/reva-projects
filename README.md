@@ -10,3 +10,4 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 
 ## Smart Board & Navigation Features
 
+- **1920×1080 Scaled Stage:** Automatically scales with CSS `transform` to fit any 16:9 smart board, projector, or laptop screen (`1366×768`, `1920×1080`, `4K`) with clean letterboxing.
