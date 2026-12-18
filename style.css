@@ -255,3 +255,10 @@ body {
 .nav-next:hover:not(:disabled) {
   background: linear-gradient(135deg, #14b8a6, #0d9488);
 }
+
+/* High-visibility focus state for keyboard & smart-board accessibility */
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 4px solid var(--accent-amber);
+  outline-offset: 3px;
+}
