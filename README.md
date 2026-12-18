@@ -61,3 +61,17 @@ Each slide is a `<section class="slide">` inside `<div class="slides">` in `inde
 - Set `data-title` to set the label shown in the `Overview (O)` grid.
 - Keep body text at **24px+** and limit each slide to one main idea.
 
+## How to Push to GitHub & Enable GitHub Pages
+
+1. Create a new **public** repository on GitHub.
+2. Run these commands inside your project folder:
+
+```bash
+git init
+git add .
+git commit -m "Add REVA science project presentation"
+git branch -M main
+git remote add origin https://github.com/<your-username>/<your-repo>.git
+git push -u origin main
+```
+
