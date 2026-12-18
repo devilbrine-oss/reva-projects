@@ -315,3 +315,50 @@ button:focus-visible,
 .slide.active .reveal-2 { transition-delay: 0.14s; }
 .slide.active .reveal-3 { transition-delay: 0.22s; }
 .slide.active .reveal-4 { transition-delay: 0.30s; }
+
+/* Slide Typography */
+.slide-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.slide-title {
+  font-family: var(--font-heading);
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.slide-subtitle {
+  font-size: 28px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.accent-teal { color: var(--accent-teal); }
+.accent-amber { color: var(--accent-amber); }
+.accent-blue { color: var(--accent-blue); }
+.accent-rose { color: var(--accent-rose); }
+.accent-emerald { color: var(--accent-emerald); }
+
+h3 {
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+p,
+li {
+  font-size: 26px;
+  color: var(--text-secondary);
+}
+
+strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
