@@ -527,3 +527,31 @@
             <p>Click "Copy" on any code block during the demo to show students how easy it is to grab the template.</p>
           </aside>
         </section>
+        <!-- ==================== SLIDE 15: STEP 3 HTML ==================== -->
+        <section class="slide" data-section="Part D • Build Your Deck" data-title="Step 3: HTML Slide Structure">
+          <div class="slide-header reveal reveal-1">
+            <h2 class="slide-title">Step 3: HTML Structure</h2>
+            <p class="slide-subtitle">Every slide is a <code>&lt;section class="slide"&gt;</code> inside a deck container.</p>
+          </div>
+          <div class="code-wrap reveal reveal-2">
+            <div class="code-header">
+              <span class="code-lang">index.html (2-Slide Example)</span>
+              <button type="button" class="copy-btn">Copy</button>
+            </div>
+            <pre><span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"slides"</span><span class="tok-tag">&gt;</span>
+  <span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"slide active"</span> <span class="tok-attr">data-section</span>=<span class="tok-str">"Introduction"</span><span class="tok-tag">&gt;</span>
+    <span class="tok-tag">&lt;h1&gt;</span>YOUR PROJECT NAME<span class="tok-tag">&lt;/h1&gt;</span>
+    <span class="tok-tag">&lt;p&gt;</span>Short problem statement in plain words.<span class="tok-tag">&lt;/p&gt;</span>
+  <span class="tok-tag">&lt;/section&gt;</span>
+
+  <span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"slide"</span> <span class="tok-attr">data-section</span>=<span class="tok-str">"Device Info"</span><span class="tok-tag">&gt;</span>
+    <span class="tok-tag">&lt;h2&gt;</span>How It Works<span class="tok-tag">&lt;/h2&gt;</span>
+    <span class="tok-tag">&lt;p&gt;</span>Sensor reads data -&gt; Controller decides -&gt; Output runs.<span class="tok-tag">&lt;/p&gt;</span>
+  <span class="tok-tag">&lt;/section&gt;</span>
+<span class="tok-tag">&lt;/div&gt;</span></pre>
+          </div>
+          <aside class="mentor-note">
+            <span class="mentor-label">Mentor Note</span>
+            <p>Point out the "active" class on the first slide — JavaScript simply moves that class from one section to the next.</p>
+          </aside>
+        </section>
