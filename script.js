@@ -272,3 +272,59 @@
   if (fullscreenBtn) {
     fullscreenBtn.addEventListener("click", toggleFullscreen);
   }
+
+  /* --------------------------------------------------------------------------
+     8. 10-Minute Presenter Countdown Timer (Button + 'T' Key)
+     -------------------------------------------------------------------------- */
+  let timerRemaining = TIMER_SECONDS_DEFAULT;
+  let timerInterval = null;
+
+  function renderTimer() {
+    if (!timerDisplay) return;
+    const mins = Math.floor(timerRemaining / 60);
+    const secs = timerRemaining % 60;
+    timerDisplay.textContent =
+      String(mins).padStart(2, "0") + ":" + String(secs).padStart(2, "0");
+    timerDisplay.classList.toggle("warning", timerRemaining <= 60);
+  }
+
+  function stopTimerInterval() {
+    if (timerInterval) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+    }
+    if (timerToggleBtn) timerToggleBtn.textContent = "Start";
+  }
+
+  function toggleTimerRun() {
+    if (timerInterval) {
+      stopTimerInterval();
+      return;
+    }
+    if (timerRemaining <= 0) timerRemaining = TIMER_SECONDS_DEFAULT;
+    if (timerToggleBtn) timerToggleBtn.textContent = "Pause";
+    timerInterval = setInterval(function () {
+      if (timerRemaining > 0) {
+        timerRemaining -= 1;
+        renderTimer();
+      } else {
+        stopTimerInterval();
+      }
+    }, 1000);
+  }
+
+  function resetTimer() {
+    stopTimerInterval();
+    timerRemaining = TIMER_SECONDS_DEFAULT;
+    renderTimer();
+  }
+
+  function toggleTimerWidget() {
+    if (!timerWidget) return;
+    const visible = timerWidget.classList.toggle("visible");
+    if (timerBtn) timerBtn.setAttribute("aria-pressed", String(visible));
+  }
+
+  if (timerBtn) timerBtn.addEventListener("click", toggleTimerWidget);
+  if (timerToggleBtn) timerToggleBtn.addEventListener("click", toggleTimerRun);
+  if (timerResetBtn) timerResetBtn.addEventListener("click", resetTimer);
