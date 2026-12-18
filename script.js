@@ -328,3 +328,47 @@
   if (timerBtn) timerBtn.addEventListener("click", toggleTimerWidget);
   if (timerToggleBtn) timerToggleBtn.addEventListener("click", toggleTimerRun);
   if (timerResetBtn) timerResetBtn.addEventListener("click", resetTimer);
+
+  /* --------------------------------------------------------------------------
+     9. Copy Code Buttons (Works both online and offline via file://)
+     -------------------------------------------------------------------------- */
+  function fallbackCopyText(text) {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    try {
+      document.execCommand("copy");
+    } catch (err) {
+      // Ignore copy failure in restricted contexts
+    }
+    document.body.removeChild(area);
+  }
+
+  function initCopyButtons() {
+    const buttons = document.querySelectorAll(".copy-btn");
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const wrap = btn.closest(".code-wrap");
+        const pre = wrap ? wrap.querySelector("pre") : null;
+        if (!pre) return;
+        const text = pre.innerText;
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(function () {
+            fallbackCopyText(text);
+          });
+        } else {
+          fallbackCopyText(text);
+        }
+
+        const original = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(function () {
+          btn.textContent = original;
+        }, 1600);
+      });
+    });
+  }
