@@ -462,3 +462,38 @@ strong {
   gap: 32px;
   align-items: start;
 }
+
+/* Cards & Icon Cards */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-teal { border-top: 5px solid var(--accent-teal); }
+.card-amber { border-top: 5px solid var(--accent-amber); }
+.card-blue { border-top: 5px solid var(--accent-blue); }
+.card-rose { border-top: 5px solid var(--accent-rose); }
+.card-emerald { border-top: 5px solid var(--accent-emerald); }
+
+.icon-badge {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-teal-dim);
+  color: var(--accent-teal);
+  flex-shrink: 0;
+}
+
+.icon-badge.amber { background: var(--accent-amber-dim); color: var(--accent-amber); }
+.icon-badge.blue { background: rgba(56, 189, 248, 0.14); color: var(--accent-blue); }
+.icon-badge.rose { background: var(--accent-rose-dim); color: var(--accent-rose); }
+.icon-badge.emerald { background: var(--accent-emerald-dim); color: var(--accent-emerald); }
