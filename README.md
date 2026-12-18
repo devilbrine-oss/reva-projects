@@ -19,3 +19,16 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 - **10-Minute Presenter Timer:** Built-in countdown widget (`10:00`) to practice or enforce the official time limit.
 - **Copyable Code Blocks:** One-click `Copy` buttons on all code and AI prompt snippets.
 
+## Keyboard Shortcuts
+
+| Key | Action |
+| :--- | :--- |
+| `→` / `↓` / `Space` / `PageDown` | Next slide |
+| `←` / `↑` / `PageUp` | Previous slide |
+| `Home` / `End` | Jump to first / last slide |
+| `N` | Show / hide Mentor Notes |
+| `O` | Open / close Slide Overview grid |
+| `F` | Toggle Fullscreen mode |
+| `T` | Show / hide 10-Minute Presenter Timer |
+| `Esc` | Close Slide Overview modal |
+
