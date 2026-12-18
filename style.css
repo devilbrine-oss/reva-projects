@@ -497,3 +497,62 @@ strong {
 .icon-badge.blue { background: rgba(56, 189, 248, 0.14); color: var(--accent-blue); }
 .icon-badge.rose { background: var(--accent-rose-dim); color: var(--accent-rose); }
 .icon-badge.emerald { background: var(--accent-emerald-dim); color: var(--accent-emerald); }
+
+/* Clean Lists */
+.clean-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.clean-list li {
+  position: relative;
+  padding-left: 34px;
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+.clean-list li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 13px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-teal);
+}
+
+.step-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  counter-reset: step;
+}
+
+.step-list li {
+  counter-increment: step;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 25px;
+}
+
+.step-list li::before {
+  content: counter(step);
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--accent-teal-dim);
+  border: 1px solid var(--border-strong);
+  color: var(--accent-teal);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
