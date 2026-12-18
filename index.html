@@ -695,3 +695,36 @@ Include: 4 official sections, SVG circuit &amp; flowchart, 28px+ fonts, Next/Pre
             <p>AI is a great helper for CSS and boilerplate, but if you cannot explain what is on your slide, judges will spot it immediately.</p>
           </aside>
         </section>
+        <!-- ==================== SLIDE 20: STEP 8 TEST & PUBLISH ==================== -->
+        <section class="slide" data-section="Part D • Build Your Deck" data-title="Step 8: Test & Publish to GitHub">
+          <div class="slide-header reveal reveal-1">
+            <h2 class="slide-title">Step 8: Test on a Big Screen &amp; Push to GitHub</h2>
+            <p class="slide-subtitle">Rehearse your 10-minute talk, test touch/swipe, then publish your repo.</p>
+          </div>
+          <div class="grid-2 reveal reveal-2">
+            <div class="card card-emerald">
+              <h3>Before You Push</h3>
+              <ul class="clean-list">
+                <li>Test on a smart board or large monitor (check font size &amp; contrast).</li>
+                <li>Test touch swipe, Next/Prev buttons, and arrow keys.</li>
+                <li>Time your team: finish cleanly under <strong>10 minutes</strong>.</li>
+                <li>Optional: Enable <strong>GitHub Pages</strong> in Repo Settings → Pages.</li>
+              </ul>
+            </div>
+            <div class="code-wrap">
+              <div class="code-header">
+                <span class="code-lang">Git Commands</span>
+                <button type="button" class="copy-btn">Copy</button>
+              </div>
+              <pre>git init
+git add .
+git commit -m "Add project presentation"
+git remote add origin &lt;your-github-repo-url&gt;
+git push -u origin main</pre>
+            </div>
+          </div>
+          <aside class="mentor-note">
+            <span class="mentor-label">Mentor Note</span>
+            <p>Once pushed, send your GitHub link to the mentor so all teams' decks can be compiled before the session.</p>
+          </aside>
+        </section>
