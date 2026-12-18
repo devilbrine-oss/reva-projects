@@ -616,3 +616,32 @@ strong {
   font-size: 24px;
   color: var(--text-secondary);
 }
+
+/* Technical Specification Table */
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 15px 22px;
+  text-align: left;
+  font-size: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.spec-table th {
+  background: var(--bg-surface-alt);
+  color: var(--accent-teal);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.spec-table tr:last-child td {
+  border-bottom: none;
+}
