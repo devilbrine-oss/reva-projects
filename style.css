@@ -1014,3 +1014,36 @@ code {
   color: var(--accent-teal);
   border: 1px solid rgba(45, 212, 191, 0.25);
 }
+
+/* Print Handout Support */
+@media print {
+  body,
+  .viewport,
+  .stage {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    transform: none !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .topbar,
+  .nav-btn,
+  .progress-track,
+  .timer-widget,
+  .overview-modal,
+  .copy-btn {
+    display: none !important;
+  }
+
+  .slide {
+    position: static !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    page-break-after: always;
+    padding: 24px !important;
+  }
+}
