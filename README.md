@@ -32,3 +32,14 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 | `T` | Show / hide 10-Minute Presenter Timer |
 | `Esc` | Close Slide Overview modal |
 
+## Project Structure
+
+```text
+reva-projects/
+├── index.html      # Complete 22-slide presentation deck
+├── style.css       # Dark navy + teal/amber theme, 16:9 scaling, animations
+├── script.js       # Navigation, touch swipe, timer, overview, copy, Mermaid fallback
+├── README.md       # Documentation and build instructions
+└── assets/         # Folder for optional offline PNG/SVG diagram backups
+```
+
