@@ -8,3 +8,5 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 2. Double-click `index.html` to open it in any modern browser (Chrome, Edge, Firefox, Safari).
 3. No internet connection or local server is required — everything (including 2D SVG diagrams and font fallbacks) works **100% offline**.
 
+## Smart Board & Navigation Features
+
