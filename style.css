@@ -780,3 +780,37 @@ strong {
 .tok-str { color: #34d399; }
 .tok-kw { color: #c084fc; }
 .tok-com { color: #64748b; font-style: italic; }
+
+/* Mentor Note Box (Toggleable via button or 'N' key) */
+.mentor-note {
+  margin-top: auto;
+  padding: 16px 24px;
+  border-radius: var(--radius-md);
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  border-left: 7px solid var(--accent-amber);
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.mentor-label {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-amber);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.mentor-note p {
+  font-size: 23px;
+  color: #fef3c7;
+  line-height: 1.38;
+}
+
+body.hide-notes .mentor-note {
+  display: none;
+}
