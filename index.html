@@ -812,3 +812,32 @@ git push -u origin main</pre>
             Build it. Understand it. Present it with confidence. Good luck!
           </div>
         </section>
+      </div>
+
+      <!-- Large Touch-Friendly Navigation Buttons -->
+      <button type="button" class="nav-btn nav-prev" id="prevBtn" aria-label="Previous slide">&#8592; Prev</button>
+      <button type="button" class="nav-btn nav-next" id="nextBtn" aria-label="Next slide">Next &#8594;</button>
+
+      <!-- Optional 10-Minute Presenter Timer Widget (Toggle with 'T') -->
+      <div class="timer-widget" id="timerWidget" aria-label="10-minute presenter timer">
+        <span class="timer-display" id="timerDisplay">10:00</span>
+        <button type="button" class="ctrl-btn" id="timerToggleBtn">Start</button>
+        <button type="button" class="ctrl-btn" id="timerResetBtn">Reset</button>
+      </div>
+
+      <!-- Slide Overview Modal (Toggle with 'O') -->
+      <div class="overview-modal" id="overviewModal" aria-hidden="true" role="dialog" aria-label="Slide Overview">
+        <div class="overview-header">
+          <h2 class="slide-title" style="font-size: 40px;">All Slides Overview</h2>
+          <button type="button" class="ctrl-btn" id="closeOverviewBtn">Close (Esc)</button>
+        </div>
+        <div class="overview-grid" id="overviewGrid"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Optional Mermaid CDN for Slide 18 (graceful offline SVG fallback built-in) -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
