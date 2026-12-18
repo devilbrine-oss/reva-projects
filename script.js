@@ -372,3 +372,66 @@
       });
     });
   }
+
+  /* --------------------------------------------------------------------------
+     10. Keyboard Navigation & Shortcuts
+     -------------------------------------------------------------------------- */
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = e.target && e.target.tagName ? e.target.tagName.toLowerCase() : "";
+    if (tag === "input" || tag === "textarea") return;
+
+    if (e.key === "Escape" && overviewModal && overviewModal.classList.contains("open")) {
+      e.preventDefault();
+      closeOverview();
+      return;
+    }
+
+    switch (e.key) {
+      case "ArrowRight":
+      case "ArrowDown":
+      case "PageDown":
+      case " ":
+        if (overviewModal && overviewModal.classList.contains("open")) return;
+        e.preventDefault();
+        nextSlide();
+        break;
+      case "ArrowLeft":
+      case "ArrowUp":
+      case "PageUp":
+        if (overviewModal && overviewModal.classList.contains("open")) return;
+        e.preventDefault();
+        prevSlide();
+        break;
+      case "Home":
+        e.preventDefault();
+        goToSlide(0);
+        break;
+      case "End":
+        e.preventDefault();
+        goToSlide(slides.length - 1);
+        break;
+      case "n":
+      case "N":
+        e.preventDefault();
+        toggleMentorNotes();
+        break;
+      case "f":
+      case "F":
+        e.preventDefault();
+        toggleFullscreen();
+        break;
+      case "t":
+      case "T":
+        e.preventDefault();
+        toggleTimerWidget();
+        break;
+      case "o":
+      case "O":
+        e.preventDefault();
+        toggleOverview();
+        break;
+      default:
+        break;
+    }
+  });
