@@ -982,3 +982,24 @@ body.hide-notes .mentor-note {
 .timer-display.warning {
   color: var(--accent-rose);
 }
+
+/* Mermaid Diagram Container & Reduced Motion */
+.mermaid-box {
+  background: #0d1526;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
