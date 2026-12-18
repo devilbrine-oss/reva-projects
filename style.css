@@ -556,3 +556,22 @@ strong {
   justify-content: center;
   flex-shrink: 0;
 }
+
+/* Callout / Tip Boxes */
+.tip-box {
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--accent-teal-dim);
+  border-left: 6px solid var(--accent-teal);
+  font-size: 24px;
+  color: var(--text-primary);
+}
+
+.warn-box {
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--accent-rose-dim);
+  border-left: 6px solid var(--accent-rose);
+  font-size: 24px;
+  color: var(--text-primary);
+}
