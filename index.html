@@ -224,3 +224,63 @@
             <p>Explain "niche" in plain words: instead of saying "everyone needs water," say "urban apartment growers who travel for 3–5 days."</p>
           </aside>
         </section>
+        <!-- ==================== SLIDE 6: SECTION 2A HARDWARE & SPECS ==================== -->
+        <section class="slide" data-section="Part B • Section 2: Device Information" data-title="Section 2: Circuit & Specifications">
+          <div class="slide-header reveal reveal-1">
+            <h2 class="slide-title">Section 2: Device Information (Hardware &amp; Specs)</h2>
+            <p class="slide-subtitle">Show what you built using a clear circuit diagram and a specification table.</p>
+          </div>
+          <div class="grid-2 reveal reveal-2">
+            <div class="diagram-box">
+              <svg viewBox="0 0 720 340" role="img" aria-label="Sample 2D circuit diagram: Sensor to Microcontroller to Display">
+                <!-- Power Rail -->
+                <line x1="60" y1="45" x2="660" y2="45" stroke="#fb7185" stroke-width="4"/>
+                <text x="65" y="34" fill="#fb7185" font-size="20" font-weight="700" font-family="JetBrains Mono, monospace">+5V VCC</text>
+                <!-- Sensor -->
+                <rect x="40" y="110" width="175" height="120" rx="14" fill="#162240" stroke="#2dd4bf" stroke-width="3"/>
+                <text x="127" y="162" text-anchor="middle" fill="#2dd4bf" font-size="22" font-weight="700" font-family="Poppins, sans-serif">Sensor</text>
+                <text x="127" y="196" text-anchor="middle" fill="#cbd5e1" font-size="18" font-family="Inter, sans-serif">Moisture Input</text>
+                <line x1="127" y1="45" x2="127" y2="110" stroke="#fb7185" stroke-width="3"/>
+                <!-- Signal 1 -->
+                <line x1="215" y1="170" x2="275" y2="170" stroke="#fbbf24" stroke-width="4"/>
+                <text x="245" y="156" text-anchor="middle" fill="#fbbf24" font-size="17" font-family="JetBrains Mono, monospace">A0</text>
+                <!-- Microcontroller -->
+                <rect x="275" y="95" width="190" height="150" rx="14" fill="#162240" stroke="#38bdf8" stroke-width="3"/>
+                <text x="370" y="158" text-anchor="middle" fill="#38bdf8" font-size="22" font-weight="700" font-family="Poppins, sans-serif">Microcontroller</text>
+                <text x="370" y="192" text-anchor="middle" fill="#cbd5e1" font-size="18" font-family="Inter, sans-serif">Logic &amp; Control</text>
+                <line x1="370" y1="45" x2="370" y2="95" stroke="#fb7185" stroke-width="3"/>
+                <!-- Signal 2 -->
+                <line x1="465" y1="170" x2="520" y2="170" stroke="#34d399" stroke-width="4"/>
+                <text x="492" y="156" text-anchor="middle" fill="#34d399" font-size="17" font-family="JetBrains Mono, monospace">I2C</text>
+                <!-- Display -->
+                <rect x="520" y="110" width="165" height="120" rx="14" fill="#162240" stroke="#34d399" stroke-width="3"/>
+                <text x="602" y="162" text-anchor="middle" fill="#34d399" font-size="22" font-weight="700" font-family="Poppins, sans-serif">Display</text>
+                <text x="602" y="196" text-anchor="middle" fill="#cbd5e1" font-size="18" font-family="Inter, sans-serif">Live Status</text>
+                <!-- Ground Rail -->
+                <line x1="60" y1="290" x2="660" y2="290" stroke="#94a3b8" stroke-width="4"/>
+                <line x1="127" y1="230" x2="127" y2="290" stroke="#94a3b8" stroke-width="3"/>
+                <line x1="370" y1="245" x2="370" y2="290" stroke="#94a3b8" stroke-width="3"/>
+                <line x1="602" y1="230" x2="602" y2="290" stroke="#94a3b8" stroke-width="3"/>
+                <text x="65" y="318" fill="#94a3b8" font-size="20" font-weight="700" font-family="JetBrains Mono, monospace">GND (0V)</text>
+              </svg>
+              <span class="diagram-caption">Sample 2D Circuit Diagram (replace with your project's wiring)</span>
+            </div>
+            <div>
+              <table class="spec-table">
+                <thead>
+                  <tr><th>Part</th><th>Specification</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Controller</td><td>5V / 16 MHz</td><td>Reads sensor &amp; decides</td></tr>
+                  <tr><td>Sensor</td><td>3.3V–5V Analog</td><td>Measures soil moisture</td></tr>
+                  <tr><td>Display</td><td>0.96&quot; OLED (I2C)</td><td>Shows % moisture</td></tr>
+                  <tr><td>Power</td><td>5V USB / Battery</td><td>Runs system safely</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <aside class="mentor-note">
+            <span class="mentor-label">Mentor Note</span>
+            <p>Remind teams: label every pin (VCC, GND, Data) on your circuit diagram so judges can follow the signal path at a glance.</p>
+          </aside>
+        </section>
