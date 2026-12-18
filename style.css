@@ -1,0 +1,13 @@
+/* ==========================================================================
+   REVA Science Projects - Smart Board Presentation Stylesheet
+   Fixed 1920x1080 stage scaled cleanly to any 16:9 or letterboxed viewport.
+   Minimum body text: 24px+ for clear smart-board readability from a distance.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
