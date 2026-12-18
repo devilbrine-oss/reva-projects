@@ -593,3 +593,33 @@
             <p>Remind teams: if you have to shrink the font to make text fit, split that slide into two slides instead!</p>
           </aside>
         </section>
+        <!-- ==================== SLIDE 17: STEP 5 JS ==================== -->
+        <section class="slide" data-section="Part D • Build Your Deck" data-title="Step 5: JavaScript Navigation">
+          <div class="slide-header reveal reveal-1">
+            <h2 class="slide-title">Step 5: JavaScript Navigation</h2>
+            <p class="slide-subtitle">Support Next/Prev buttons, touch swipe, arrow keys, and a progress bar.</p>
+          </div>
+          <div class="code-wrap reveal reveal-2">
+            <div class="code-header">
+              <span class="code-lang">script.js</span>
+              <button type="button" class="copy-btn">Copy</button>
+            </div>
+            <pre><span class="tok-kw">const</span> slides = document.querySelectorAll(<span class="tok-str">".slide"</span>);
+<span class="tok-kw">let</span> index = 0;
+
+<span class="tok-kw">function</span> showSlide(n) {
+  index = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, i) =&gt; s.classList.toggle(<span class="tok-str">"active"</span>, i === index));
+  progressBar.style.width = ((index + 1) / slides.length) * 100 + <span class="tok-str">"%"</span>;
+}
+
+document.addEventListener(<span class="tok-str">"keydown"</span>, (e) =&gt; {
+  <span class="tok-kw">if</span> (e.key === <span class="tok-str">"ArrowRight"</span>) showSlide(index + 1);
+  <span class="tok-kw">if</span> (e.key === <span class="tok-str">"ArrowLeft"</span>) showSlide(index - 1);
+});</pre>
+          </div>
+          <aside class="mentor-note">
+            <span class="mentor-label">Mentor Note</span>
+            <p>Also add touch/pointer swipe listeners and big 72px+ Next/Prev buttons so it works smoothly on touchscreen smart boards.</p>
+          </aside>
+        </section>
