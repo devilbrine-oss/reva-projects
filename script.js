@@ -248,3 +248,27 @@
 
   if (overviewBtn) overviewBtn.addEventListener("click", toggleOverview);
   if (closeOverviewBtn) closeOverviewBtn.addEventListener("click", closeOverview);
+
+  /* --------------------------------------------------------------------------
+     7. Fullscreen Toggle (Button + 'F' Key)
+     -------------------------------------------------------------------------- */
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(function () {});
+    } else {
+      document.exitFullscreen().catch(function () {});
+    }
+  }
+
+  document.addEventListener("fullscreenchange", function () {
+    if (fullscreenBtn) {
+      const isFs = Boolean(document.fullscreenElement);
+      fullscreenBtn.setAttribute("aria-pressed", String(isFs));
+      fullscreenBtn.textContent = isFs ? "Exit Full (F)" : "Fullscreen (F)";
+    }
+    scaleStage();
+  });
+
+  if (fullscreenBtn) {
+    fullscreenBtn.addEventListener("click", toggleFullscreen);
+  }
