@@ -657,12 +657,17 @@ document.addEventListener(<span class="tok-str">"keydown"</span>, (e) =&gt; {
                   Sensor --> Controller --> Display
               </div>
               <svg class="mermaid-fallback" viewBox="0 0 600 140" role="img" aria-label="Fallback flowchart: Sensor to Controller to Display">
+                <defs>
+                  <marker id="arrow-s18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8" />
+                  </marker>
+                </defs>
                 <rect x="20" y="35" width="150" height="70" rx="12" fill="#162240" stroke="#2dd4bf" stroke-width="3"/>
                 <text x="95" y="78" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">Sensor</text>
-                <line x1="170" y1="70" x2="220" y2="70" stroke="#94a3b8" stroke-width="3"/>
+                <line x1="170" y1="70" x2="214" y2="70" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow-s18)"/>
                 <rect x="220" y="35" width="160" height="70" rx="12" fill="#162240" stroke="#38bdf8" stroke-width="3"/>
                 <text x="300" y="78" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">Controller</text>
-                <line x1="380" y1="70" x2="430" y2="70" stroke="#94a3b8" stroke-width="3"/>
+                <line x1="380" y1="70" x2="424" y2="70" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow-s18)"/>
                 <rect x="430" y="35" width="150" height="70" rx="12" fill="#162240" stroke="#34d399" stroke-width="3"/>
                 <text x="505" y="78" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">Display</text>
               </svg>
