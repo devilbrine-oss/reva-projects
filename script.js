@@ -182,3 +182,69 @@
   if (notesBtn) {
     notesBtn.addEventListener("click", toggleMentorNotes);
   }
+
+  /* --------------------------------------------------------------------------
+     6. Slide Overview Grid Modal (Button + 'O' Key)
+     -------------------------------------------------------------------------- */
+  function buildOverviewGrid() {
+    if (!overviewGrid) return;
+    overviewGrid.innerHTML = "";
+    slides.forEach(function (slide, idx) {
+      const heading = slide.querySelector("h1, h2");
+      const title = slide.dataset.title || (heading ? heading.textContent.trim() : "Slide " + (idx + 1));
+
+      const item = document.createElement("button");
+      item.type = "button";
+      item.className = "overview-item";
+      item.dataset.index = String(idx);
+
+      const numSpan = document.createElement("span");
+      numSpan.className = "overview-item-num";
+      numSpan.textContent = String(idx + 1).padStart(2, "0") + " • " + (slide.dataset.section || "");
+
+      const titleSpan = document.createElement("span");
+      titleSpan.className = "overview-item-title";
+      titleSpan.textContent = title;
+
+      item.appendChild(numSpan);
+      item.appendChild(titleSpan);
+
+      item.addEventListener("click", function () {
+        goToSlide(idx);
+        closeOverview();
+      });
+
+      overviewGrid.appendChild(item);
+    });
+  }
+
+  function updateOverviewActive(index) {
+    if (!overviewGrid) return;
+    const items = overviewGrid.querySelectorAll(".overview-item");
+    items.forEach(function (item, idx) {
+      item.classList.toggle("current", idx === index);
+    });
+  }
+
+  function openOverview() {
+    if (!overviewModal) return;
+    overviewModal.classList.add("open");
+    overviewModal.setAttribute("aria-hidden", "false");
+    if (overviewBtn) overviewBtn.setAttribute("aria-pressed", "true");
+  }
+
+  function closeOverview() {
+    if (!overviewModal) return;
+    overviewModal.classList.remove("open");
+    overviewModal.setAttribute("aria-hidden", "true");
+    if (overviewBtn) overviewBtn.setAttribute("aria-pressed", "false");
+  }
+
+  function toggleOverview() {
+    if (!overviewModal) return;
+    if (overviewModal.classList.contains("open")) closeOverview();
+    else openOverview();
+  }
+
+  if (overviewBtn) overviewBtn.addEventListener("click", toggleOverview);
+  if (closeOverviewBtn) closeOverviewBtn.addEventListener("click", closeOverview);
