@@ -457,3 +457,19 @@
       }
     }
   }
+
+  /* --------------------------------------------------------------------------
+     12. Bootstrap
+     -------------------------------------------------------------------------- */
+  window.addEventListener("resize", scaleStage);
+  window.addEventListener("hashchange", function () {
+    goToSlide(parseSlideFromHash(), false);
+  });
+
+  scaleStage();
+  buildOverviewGrid();
+  initCopyButtons();
+  renderTimer();
+  goToSlide(parseSlideFromHash(), true);
+  initMermaidFallback();
+})();
