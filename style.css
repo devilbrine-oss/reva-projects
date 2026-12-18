@@ -575,3 +575,44 @@ strong {
   font-size: 24px;
   color: var(--text-primary);
 }
+
+/* Horizontal 10-Minute Time Split Bar */
+.time-bar-wrap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.time-bar {
+  display: flex;
+  height: 62px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.time-seg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  color: #07101f;
+}
+
+.seg-1 { width: 20%; background: var(--accent-teal); }
+.seg-2 { width: 40%; background: var(--accent-blue); }
+.seg-3 { width: 20%; background: var(--accent-amber); }
+.seg-4 { width: 20%; background: var(--accent-emerald); }
+
+.time-legend {
+  display: flex;
+  justify-content: space-between;
+  font-size: 24px;
+  color: var(--text-secondary);
+}
