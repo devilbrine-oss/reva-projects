@@ -69,3 +69,37 @@ body {
   overscroll-behavior: none;
   touch-action: pan-y;
 }
+
+/* Viewport wrapper centers the 1920x1080 stage */
+.viewport {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 35%, #111c36 0%, var(--bg-outer) 78%);
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  background: linear-gradient(155deg, #0b1120 0%, #0f172a 55%, #0a1326 100%);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.75);
+  overflow: hidden;
+  transform-origin: center center;
+  flex-shrink: 0;
+}
+
+/* Subtle background grid pattern for depth */
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+}
