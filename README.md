@@ -82,3 +82,5 @@ git push -u origin main
 
 ## Quick Customization Points
 
+1. **Colors:** Edit CSS variables (`--bg-stage`, `--accent-teal`, `--accent-amber`) at the top of `style.css`.
+2. **Fonts:** Update `--font-heading`, `--font-body`, and `--font-mono` in `style.css` (and the Google Fonts link in `index.html`).
