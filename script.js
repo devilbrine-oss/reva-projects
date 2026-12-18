@@ -126,3 +126,6 @@
       goToSlide(currentIndex - 1);
     }
   }
+
+  if (prevBtn) prevBtn.addEventListener("click", prevSlide);
+  if (nextBtn) nextBtn.addEventListener("click", nextSlide);
