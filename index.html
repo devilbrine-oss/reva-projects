@@ -16,3 +16,17 @@
       <div class="progress-track" aria-hidden="true">
         <div class="progress-fill" id="progressFill"></div>
       </div>
+      <!-- Top Bar: Section Tag + Utility Controls -->
+      <header class="topbar">
+        <div class="section-pill" id="sectionPill">Opening</div>
+        <div class="topbar-controls">
+          <div class="slide-counter" id="slideCounter" aria-live="polite">1 / 22</div>
+          <button type="button" class="ctrl-btn" id="timerBtn" aria-pressed="false" title="Toggle 10-minute timer (T)">Timer (T)</button>
+          <button type="button" class="ctrl-btn" id="notesBtn" aria-pressed="true" title="Toggle mentor notes (N)">Notes: On (N)</button>
+          <button type="button" class="ctrl-btn" id="overviewBtn" aria-pressed="false" title="Open slide overview (O)">Overview (O)</button>
+          <button type="button" class="ctrl-btn" id="fullscreenBtn" aria-pressed="false" title="Toggle fullscreen (F)">Fullscreen (F)</button>
+        </div>
+      </header>
+
+      <!-- Slides Deck -->
+      <div class="slides" id="slides">
