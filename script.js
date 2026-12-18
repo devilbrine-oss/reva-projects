@@ -48,3 +48,22 @@
     const scale = Math.min(scaleX, scaleY);
     stage.style.transform = "scale(" + scale + ")";
   }
+
+  /* --------------------------------------------------------------------------
+     2. URL Hash Sync (#slide-1 .. #slide-N)
+     Keeps the active slide across page refreshes.
+     -------------------------------------------------------------------------- */
+  function parseSlideFromHash() {
+    const match = window.location.hash.match(/^#slide-(\d+)$/i);
+    if (!match) return 0;
+    const num = parseInt(match[1], 10);
+    if (Number.isNaN(num)) return 0;
+    return Math.max(0, Math.min(slides.length - 1, num - 1));
+  }
+
+  function syncHash(index) {
+    const targetHash = "#slide-" + (index + 1);
+    if (window.location.hash !== targetHash) {
+      history.replaceState(null, "", targetHash);
+    }
+  }
