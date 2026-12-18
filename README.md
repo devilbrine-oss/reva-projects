@@ -13,3 +13,4 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 - **1920×1080 Scaled Stage:** Automatically scales with CSS `transform` to fit any 16:9 smart board, projector, or laptop screen (`1366×768`, `1920×1080`, `4K`) with clean letterboxing.
 - **Large Touch Controls:** Bottom-corner `Prev` and `Next` buttons with `76px` height for effortless tapping.
 - **Swipe Gestures:** Swipe left or right anywhere on the stage using touch or pointer events.
+- **URL Hash Sync:** Tracks the active slide (`#slide-1` .. `#slide-22`) so refreshing keeps your place.
