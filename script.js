@@ -167,3 +167,18 @@
       isSwiping = false;
     });
   }
+
+  /* --------------------------------------------------------------------------
+     5. Mentor Notes Toggle (Button + 'N' Key)
+     -------------------------------------------------------------------------- */
+  function toggleMentorNotes() {
+    const hidden = document.body.classList.toggle("hide-notes");
+    if (notesBtn) {
+      notesBtn.setAttribute("aria-pressed", String(!hidden));
+      notesBtn.textContent = hidden ? "Notes: Off (N)" : "Notes: On (N)";
+    }
+  }
+
+  if (notesBtn) {
+    notesBtn.addEventListener("click", toggleMentorNotes);
+  }
