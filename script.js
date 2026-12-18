@@ -67,3 +67,62 @@
       history.replaceState(null, "", targetHash);
     }
   }
+
+  /* --------------------------------------------------------------------------
+     3. Slide Navigation & Progress UI
+     -------------------------------------------------------------------------- */
+  function goToSlide(nextIndex, updateHash) {
+    if (slides.length === 0) return;
+    const clamped = Math.max(0, Math.min(slides.length - 1, nextIndex));
+    const prevIndex = currentIndex;
+    currentIndex = clamped;
+
+    slides.forEach(function (slide, idx) {
+      slide.classList.remove("active", "exit-left");
+      if (idx === clamped) {
+        slide.classList.add("active");
+        slide.setAttribute("aria-hidden", "false");
+      } else {
+        if (idx < clamped && idx === prevIndex) {
+          slide.classList.add("exit-left");
+        }
+        slide.setAttribute("aria-hidden", "true");
+      }
+    });
+
+    // Update top section pill, counter, and progress bar
+    const activeSlide = slides[clamped];
+    if (sectionPill) {
+      sectionPill.textContent = activeSlide.dataset.section || "REVA Science Projects";
+    }
+    if (slideCounter) {
+      slideCounter.textContent = (clamped + 1) + " / " + slides.length;
+    }
+    if (progressFill) {
+      const pct = ((clamped + 1) / slides.length) * 100;
+      progressFill.style.width = pct + "%";
+    }
+
+    // Update Prev / Next button disabled states
+    if (prevBtn) prevBtn.disabled = clamped === 0;
+    if (nextBtn) nextBtn.disabled = clamped === slides.length - 1;
+
+    // Highlight current slide in overview modal
+    updateOverviewActive(clamped);
+
+    if (updateHash !== false) {
+      syncHash(clamped);
+    }
+  }
+
+  function nextSlide() {
+    if (currentIndex < slides.length - 1) {
+      goToSlide(currentIndex + 1);
+    }
+  }
+
+  function prevSlide() {
+    if (currentIndex > 0) {
+      goToSlide(currentIndex - 1);
+    }
+  }
