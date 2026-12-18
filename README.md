@@ -15,3 +15,4 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 - **Swipe Gestures:** Swipe left or right anywhere on the stage using touch or pointer events.
 - **URL Hash Sync:** Tracks the active slide (`#slide-1` .. `#slide-22`) so refreshing keeps your place.
 - **Slide Overview Grid:** Click `Overview (O)` to jump directly to any slide.
+- **Mentor Notes:** Toggleable yellow speaker notes at the bottom of slides.
