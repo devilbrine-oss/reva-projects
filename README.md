@@ -80,3 +80,5 @@ git push -u origin main
    - Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
    - Your presentation will be live at `https://<your-username>.github.io/<your-repo>/`.
 
+## Quick Customization Points
+
