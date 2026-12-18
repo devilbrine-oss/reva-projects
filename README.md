@@ -75,3 +75,8 @@ git remote add origin https://github.com/<your-username>/<your-repo>.git
 git push -u origin main
 ```
 
+3. *(Optional)* Enable **GitHub Pages**:
+   - Open your repository on GitHub → **Settings** → **Pages**.
+   - Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
+   - Your presentation will be live at `https://<your-username>.github.io/<your-repo>/`.
+
