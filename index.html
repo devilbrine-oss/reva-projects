@@ -623,3 +623,43 @@ document.addEventListener(<span class="tok-str">"keydown"</span>, (e) =&gt; {
             <p>Also add touch/pointer swipe listeners and big 72px+ Next/Prev buttons so it works smoothly on touchscreen smart boards.</p>
           </aside>
         </section>
+        <!-- ==================== SLIDE 18: STEP 6 DIAGRAMS & MERMAID ==================== -->
+        <section class="slide" data-section="Part D • Build Your Deck" data-title="Step 6: Add Diagrams & Mermaid">
+          <div class="slide-header reveal reveal-1">
+            <h2 class="slide-title">Step 6: Add 2D Diagrams (SVG, Assets &amp; Mermaid)</h2>
+            <p class="slide-subtitle">Always keep an offline SVG or PNG backup in <code>assets/</code> in case Wi-Fi drops.</p>
+          </div>
+          <div class="grid-2 reveal reveal-2">
+            <div class="code-wrap">
+              <div class="code-header">
+                <span class="code-lang">Mermaid CDN + Example</span>
+                <button type="button" class="copy-btn">Copy</button>
+              </div>
+              <pre><span class="tok-tag">&lt;script</span> <span class="tok-attr">src</span>=<span class="tok-str">"https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"</span><span class="tok-tag">&gt;&lt;/script&gt;</span>
+<span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"mermaid"</span><span class="tok-tag">&gt;</span>
+  flowchart LR
+    Sensor --&gt; Controller --&gt; Display
+<span class="tok-tag">&lt;/div&gt;</span></pre>
+            </div>
+            <div class="mermaid-box">
+              <div class="mermaid-live" style="display: none;">
+                flowchart LR
+                  Sensor --> Controller --> Display
+              </div>
+              <svg class="mermaid-fallback" viewBox="0 0 600 140" role="img" aria-label="Fallback flowchart: Sensor to Controller to Display">
+                <rect x="20" y="35" width="150" height="70" rx="12" fill="#162240" stroke="#2dd4bf" stroke-width="3"/>
+                <text x="95" y="78" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">Sensor</text>
+                <line x1="170" y1="70" x2="220" y2="70" stroke="#94a3b8" stroke-width="3"/>
+                <rect x="220" y="35" width="160" height="70" rx="12" fill="#162240" stroke="#38bdf8" stroke-width="3"/>
+                <text x="300" y="78" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">Controller</text>
+                <line x1="380" y1="70" x2="430" y2="70" stroke="#94a3b8" stroke-width="3"/>
+                <rect x="430" y="35" width="150" height="70" rx="12" fill="#162240" stroke="#34d399" stroke-width="3"/>
+                <text x="505" y="78" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">Display</text>
+              </svg>
+            </div>
+          </div>
+          <aside class="mentor-note">
+            <span class="mentor-label">Mentor Note</span>
+            <p>This slide renders Mermaid live when online, and automatically falls back to an inline SVG when offline — show students why backups matter!</p>
+          </aside>
+        </section>
