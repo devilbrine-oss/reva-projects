@@ -555,3 +555,41 @@
             <p>Point out the "active" class on the first slide — JavaScript simply moves that class from one section to the next.</p>
           </aside>
         </section>
+        <!-- ==================== SLIDE 16: STEP 4 CSS ==================== -->
+        <section class="slide" data-section="Part D • Build Your Deck" data-title="Step 4: CSS for Smart Boards">
+          <div class="slide-header reveal reveal-1">
+            <h2 class="slide-title">Step 4: CSS Styling for Smart Boards</h2>
+            <p class="slide-subtitle">Design for the back row of the room: high contrast, 16:9, big text.</p>
+          </div>
+          <div class="cols-wide-right reveal reveal-2">
+            <div class="card card-blue">
+              <h3>Smart-Board CSS Rules</h3>
+              <ul class="clean-list">
+                <li><strong>16:9 Stage:</strong> 1920×1080 scaled to fit any screen.</li>
+                <li><strong>Large Fonts:</strong> 28px+ body text, 48px+ headings.</li>
+                <li><strong>High Contrast:</strong> Bright text on dark navy (or dark on white).</li>
+                <li><strong>Less Text:</strong> One idea per slide, max ~6 lines.</li>
+              </ul>
+            </div>
+            <div class="code-wrap">
+              <div class="code-header">
+                <span class="code-lang">style.css</span>
+                <button type="button" class="copy-btn">Copy</button>
+              </div>
+              <pre><span class="tok-attr">.slide</span> {
+  <span class="tok-kw">position</span>: absolute; inset: 0;
+  <span class="tok-kw">display</span>: flex; flex-direction: column;
+  <span class="tok-kw">justify-content</span>: center; padding: 72px;
+  <span class="tok-kw">opacity</span>: 0; pointer-events: none;
+  <span class="tok-kw">transition</span>: opacity 0.35s ease, transform 0.35s ease;
+}
+<span class="tok-attr">.slide.active</span> {
+  <span class="tok-kw">opacity</span>: 1; pointer-events: auto;
+}</pre>
+            </div>
+          </div>
+          <aside class="mentor-note">
+            <span class="mentor-label">Mentor Note</span>
+            <p>Remind teams: if you have to shrink the font to make text fit, split that slide into two slides instead!</p>
+          </aside>
+        </section>
