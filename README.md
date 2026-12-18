@@ -4,3 +4,5 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 
 ## How to Run
 
+1. Download or clone this repository.
+2. Double-click `index.html` to open it in any modern browser (Chrome, Edge, Firefox, Safari).
