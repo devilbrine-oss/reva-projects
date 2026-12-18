@@ -84,3 +84,6 @@ git push -u origin main
 
 1. **Colors:** Edit CSS variables (`--bg-stage`, `--accent-teal`, `--accent-amber`) at the top of `style.css`.
 2. **Fonts:** Update `--font-heading`, `--font-body`, and `--font-mono` in `style.css` (and the Google Fonts link in `index.html`).
+3. **Add a Slide:** Copy any `<section class="slide">` block in `index.html` — slide counters and overview items update automatically.
+4. **Change Timer Duration:** Edit `TIMER_SECONDS_DEFAULT` in `script.js` (default is `10 * 60` seconds).
+5. **Hide Mentor Notes by Default:** Add `class="hide-notes"` to `<body>` in `index.html`.
