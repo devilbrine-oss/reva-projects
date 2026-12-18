@@ -17,3 +17,5 @@ A production-quality, smart-board-ready 16:9 slide presentation built with **pur
 - **Slide Overview Grid:** Click `Overview (O)` to jump directly to any slide.
 - **Mentor Notes:** Toggleable yellow speaker notes at the bottom of slides.
 - **10-Minute Presenter Timer:** Built-in countdown widget (`10:00`) to practice or enforce the official time limit.
+- **Copyable Code Blocks:** One-click `Copy` buttons on all code and AI prompt snippets.
+
