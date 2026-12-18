@@ -435,3 +435,25 @@
         break;
     }
   });
+
+  /* --------------------------------------------------------------------------
+     11. Mermaid Diagram Support (Online CDN with Offline SVG Fallback)
+     -------------------------------------------------------------------------- */
+  function initMermaidFallback() {
+    const liveNodes = document.querySelectorAll(".mermaid-live");
+    const fallbackNodes = document.querySelectorAll(".mermaid-fallback");
+
+    if (typeof window.mermaid !== "undefined" && liveNodes.length > 0) {
+      try {
+        window.mermaid.initialize({ startOnLoad: false, theme: "dark" });
+        window.mermaid.run({ nodes: liveNodes }).then(function () {
+          fallbackNodes.forEach(function (el) { el.style.display = "none"; });
+          liveNodes.forEach(function (el) { el.style.display = "block"; });
+        }).catch(function () {
+          // Keep SVG fallback visible if Mermaid rendering fails
+        });
+      } catch (err) {
+        // Offline or blocked CDN: fallback SVG remains visible
+      }
+    }
+  }
