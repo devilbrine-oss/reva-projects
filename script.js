@@ -129,3 +129,41 @@
 
   if (prevBtn) prevBtn.addEventListener("click", prevSlide);
   if (nextBtn) nextBtn.addEventListener("click", nextSlide);
+
+  /* --------------------------------------------------------------------------
+     4. Touch & Pointer Swipe Navigation (Smart Board Friendly)
+     -------------------------------------------------------------------------- */
+  let swipeStartX = 0;
+  let swipeStartY = 0;
+  let isSwiping = false;
+
+  function shouldIgnoreSwipe(target) {
+    return Boolean(
+      target.closest("button, a, pre, code, .overview-modal, .timer-widget")
+    );
+  }
+
+  if (stage) {
+    stage.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0 && e.pointerType === "mouse") return;
+      if (shouldIgnoreSwipe(e.target)) return;
+      swipeStartX = e.clientX;
+      swipeStartY = e.clientY;
+      isSwiping = true;
+    });
+
+    stage.addEventListener("pointerup", function (e) {
+      if (!isSwiping) return;
+      isSwiping = false;
+      const dx = e.clientX - swipeStartX;
+      const dy = e.clientY - swipeStartY;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        if (dx < 0) nextSlide();
+        else prevSlide();
+      }
+    });
+
+    stage.addEventListener("pointercancel", function () {
+      isSwiping = false;
+    });
+  }
