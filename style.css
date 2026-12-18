@@ -670,3 +670,18 @@ strong {
   color: var(--text-muted);
   text-align: center;
 }
+
+/* Do vs Don't / Good vs Bad Comparison */
+.compare-good {
+  background: rgba(52, 211, 153, 0.08);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+}
+
+.compare-bad {
+  background: rgba(251, 113, 133, 0.08);
+  border: 1px solid rgba(251, 113, 133, 0.45);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+}
